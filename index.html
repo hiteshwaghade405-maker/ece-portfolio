@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ECE Engineering Portfolio | Electronics & Communication Engineering Student</title>
+    <meta
+      name="description"
+      content="Professional interactive engineering portfolio of an Electronics and Communication Engineering (ECE) student exploring embedded systems, electronics, IoT, AI, and robotics."
+    />
+    <meta name="keywords" content="ECE, Electronics and Communication Engineering, Embedded Systems, IoT, Robotics, Portfolio, Student Engineer, Maharashtra, India" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="ECE Engineering Portfolio | Digital Identity" />
+    <meta
+      property="og:description"
+      content="Interactive engineering portfolio featuring a live skill network, authentic project documentation, education timeline, and career roadmap."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0f172a" />
+
+    <!-- Favicon (SVG monogram placeholder — replace with custom icon in public/) -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Google Fonts: Plus Jakarta Sans + JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent flash of incorrect theme on initial load -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-navy-950 dark:text-slate-100 antialiased selection:bg-teal-500/20 selection:text-teal-700 dark:selection:text-teal-300">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
